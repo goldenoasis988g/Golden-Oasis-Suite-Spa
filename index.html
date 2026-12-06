@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Golden Oasis Suite & Spa – Przewodnik Gościa</title>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <style>
+        :root {
+            --bg-dark: #141414;
+            --card-bg: #1f1f1f;
+            --gold: #d4af37;
+            --gold-light: #f3e5ab;
+            --text-main: #f5f5f5;
+            --text-muted: #a3a3a3;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            background-color: var(--bg-dark);
+            background-image: repeating-linear-gradient(90deg, rgba(255,255,255,0.02) 0px, rgba(255,255,255,0.02) 2px, transparent 2px, transparent 18px);
+            color: var(--text-main);
+            font-family: 'Montserrat', sans-serif;
+            line-height: 1.6;
+            padding: 20px 16px 40px;
+        }
+        .container { max-width: 480px; margin: 0 auto; }
+        header { text-align: center; padding: 20px 0 28px; border-bottom: 1px solid rgba(212, 175, 55, 0.3); margin-bottom: 24px; }
+        h1 { font-family: 'Playfair Display', serif; color: var(--gold); font-size: 26px; letter-spacing: 1px; margin-bottom: 8px; }
+        .subtitle { color: var(--text-muted); font-size: 14px; }
+        
+        .btn {
+            display: flex; align-items: center; justify-content: center; gap: 10px;
+            width: 100%; padding: 16px; margin-bottom: 14px;
+            border-radius: 12px; text-decoration: none; font-weight: 600; font-size: 15px;
+            transition: transform 0.2s, opacity 0.2s; cursor: pointer; border: none;
+        }
+        .btn:active { transform: scale(0.98); }
+        .btn-gold { background: linear-gradient(135deg, #d4af37, #b59020); color: #111; box-shadow: 0 4px 15px rgba(212, 175, 55, 0.25); }
+        .btn-outline { background: var(--card-bg); color: var(--text-main); border: 1px solid rgba(212, 175, 55, 0.5); }
+        
+        .card { background: var(--card-bg); border-radius: 14px; padding: 18px; margin-bottom: 16px; border: 1px solid #2c2c2c; }
+        .card-title { color: var(--gold); font-size: 16px; font-weight: 600; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }
+        
+        .wifi-box { display: flex; justify-content: space-between; align-items: center; background: #141414; padding: 12px; border-radius: 8px; margin-top: 8px; border: 1px dashed #333; }
+        .copy-btn { background: var(--gold); color: #111; border: none; padding: 6px 12px; border-radius: 6px; font-size: 12px; font-weight: 600; cursor: pointer; }
+        
+        details { background: var(--card-bg); border-radius: 12px; margin-bottom: 12px; border: 1px solid #2c2c2c; overflow: hidden; }
+        summary { padding: 16px; font-weight: 600; cursor: pointer; color: var(--gold-light); list-style: none; display: flex; justify-content: space-between; align-items: center; }
+        summary::after { content: '+'; color: var(--gold); font-size: 20px; }
+        details[open] summary::after { content: '−'; }
+        .details-content { padding: 0 16px 16px; font-size: 14px; color: #d4d4d4; border-top: 1px solid #2a2a2a; padding-top: 12px; }
+        .details-content ul { padding-left: 18px; }
+        .details-content li { margin-bottom: 6px; }
+        
+        footer { text-align: center; margin-top: 30px; font-size: 12px; color: var(--text-muted); }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>GOLDEN OASIS<br><span style="font-size: 18px; font-weight: 400;">SUITE &amp; SPA</span></h1>
+        <p class="subtitle">Witamy w strefie relaksu. Cieszymy się, że tu jesteście!</p>
+    </header>
+
+    <!-- =====================================================================
+         1. PRZYCISK OPINII GOOGLE (UKRYTY)
+         Gdy założysz wizytówkę Google, usuń linijki z napisem USUŃ TĘ LINIJKĘ
+         i wklej swój link z Google zamiast LINK_DO_OPINII_GOOGLE
+         ===================================================================== -->
+    <!-- USUŃ TĘ LINIJKĘ GDY BĘDZIESZ MIEĆ LINK GOOGLE
+    <a href="LINK_DO_OPINII_GOOGLE" target="_blank" class="btn btn-gold">
+        ⭐ Zostaw opinię o pobycie
+    </a>
+    USUŃ TĘ LINIJKĘ GDY BĘDZIESZ MIEĆ LINK GOOGLE -->
+
+    <!-- AKTYWNY PRZYCISK INSTAGRAM -->
+    <a href="https://www.instagram.com/golden_oasis_suite_and_spa" target="_blank" class="btn btn-gold">
+        📸 Oznacz nas na Instagramie
+    </a>
+
+    <!-- =====================================================================
+         2. KARTA WI-FI (UKRYTA)
+         Gdy podłączysz router i Access Pointy, usuń linijki USUŃ TĘ LINIJKĘ
+         i wpisz swoją nazwę sieci oraz hasło
+         ===================================================================== -->
+    <!-- USUŃ TĘ LINIJKĘ GDY PODŁĄCZYSZ WIFI
+    <div class="card">
+        <div class="card-title">📶 Szybkie Wi-Fi</div>
+        <p style="font-size: 13px; color: #aaa;">Sieć: <strong style="color: #fff;">Golden_Oasis_SPA</strong></p>
+        <div class="wifi-box">
+            <span id="wifiPass" style="font-family: monospace; font-size: 15px;">TwojeHasloWifi</span>
+            <button class="copy-btn" onclick="copyWifi()">Kopiuj hasło</button>
+        </div>
+    </div>
+    USUŃ TĘ LINIJKĘ GDY PODŁĄCZYSZ WIFI -->
+
+    <!-- INSTRUKCJE OBSŁUGI SPA -->
+    <details>
+        <summary>🛁 Jacuzzi Sundance Spas – zasady</summary>
+        <div class="details-content">
+            <ul>
+                <li><strong>Prysznic przed wejściem:</strong> Prosimy o opłukanie ciała przed wejściem do wody (kosmetyki i balsamy zaburzają filtrację).</li>
+                <li><strong>Zakaz dolewania płynów:</strong> Nie wlewamy do jacuzzi olejków eterycznych, soli ani płynów do kąpieli.</li>
+                <li><strong>Bez szkła:</strong> W strefie wody korzystamy wyłącznie z nietłukących się kieliszków przygotowanych w apartamencie.</li>
+                <li><strong>Pokrywa termiczna:</strong> Po zakończeniu kąpieli prosimy o zamknięcie pokrywy, aby utrzymać temperaturę wody.</li>
+            </ul>
+        </div>
+    </details>
+
+    <details>
+        <summary>🔥 Sauna fińska (piec Harvia 8 kW)</summary>
+        <div class="details-content">
+            <ul>
+                <li><strong>Nagrzewanie:</strong> Sauna osiąga optymalną temperaturę (80–90°C) po ok. 30–40 minutach od włączenia.</li>
+                <li><strong>Olejki eteryczne:</strong> Używamy wyłącznie olejków rozcieńczonych w wodzie w cebrzyku – nigdy nie lejemy czystego olejku bezpośrednio na rozgrzane kamienie.</li>
+                <li><strong>Ręczniki:</strong> Prosimy o siadanie na dużych ręcznikach saunowych (również pod stopami).</li>
+                <li><strong>Wyłączenie:</strong> Po zakończeniu seansu upewnij się, że piec został wyłączony.</li>
+            </ul>
+        </div>
+    </details>
+
+    <!-- KONTAKT Z GOSPODARZEM -->
+    <a href="tel:+48794909005" class="btn btn-outline" style="margin-top: 16px;">
+        📞 Zadzwoń do gospodarza (794 909 005)
+    </a>
+
+    <footer>
+        Życzymy niezapomnianego wypoczynku!<br>
+        Oznacz nas na relacji: <strong>@golden_oasis_suite_and_spa</strong>
+    </footer>
+</div>
+
+<script>
+    function copyWifi() {
+        const pass = document.getElementById('wifiPass').innerText;
+        navigator.clipboard.writeText(pass);
+        const btn = document.querySelector('.copy-btn');
+        btn.innerText = 'Skopiowano!';
+        setTimeout(() => { btn.innerText = 'Kopiuj hasło'; }, 2000);
+    }
+</script>
+
+</body>
+</html>
