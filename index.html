@@ -4,11 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Golden Oasis Suite & Spa – Przewodnik Gościa</title>
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
     <link href="https://googleapis.com" rel="stylesheet">
     <style>
         :root {
             --bg-deep: #0b0b0c;
-            --card-surface: rgba(24, 24, 27, 0.82);
+            --card-surface: rgba(24, 24, 27, 0.85);
             --gold-primary: #d4af37;
             --gold-soft: #f3e5ab;
             --gold-border: rgba(212, 175, 55, 0.35);
@@ -44,41 +46,35 @@
             background: linear-gradient(90deg, transparent, var(--gold-primary), transparent);
         }
         .palm-logo {
-            width: 150px;
+            width: 170px;
             height: auto;
-            margin: 0 auto 6px;
+            margin: 0 auto 4px;
             display: block;
             filter: drop-shadow(0 6px 20px rgba(212, 175, 55, 0.25));
         }
         .brand-title {
             font-family: 'Cinzel', serif;
-            font-size: 27px;
+            font-size: 26px;
             font-weight: 700;
-            letter-spacing: 3px;
+            letter-spacing: 2px;
             background: linear-gradient(135deg, #f7eab9 0%, #d4af37 50%, #9e7714 100%);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
             text-transform: uppercase;
             line-height: 1.15;
         }
-        .divider-star {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 10px;
-            margin: 8px auto;
-            max-width: 260px;
+        .brand-title .big-cap {
+            font-size: 33px;
         }
-        .divider-line {
-            flex: 1;
-            height: 1.5px;
-            background: linear-gradient(90deg, transparent, var(--gold-primary));
-        }
-        .divider-line.right {
-            background: linear-gradient(90deg, var(--gold-primary), transparent);
+        .single-gold-line {
+            width: 240px;
+            height: 2px;
+            margin: 8px auto 10px;
+            background: linear-gradient(90deg, transparent 0%, #d4af37 15%, #f3e5ab 50%, #d4af37 85%, transparent 100%);
+            border-radius: 2px;
         }
         .brand-sub {
-            font-family: 'Cinzel', serif;
+            font-family: 'Plus Jakarta Sans', sans-serif;
             font-size: 13px;
             font-weight: 600;
             letter-spacing: 6px;
@@ -179,42 +175,36 @@
 
 <div class="container">
     <header>
-        <!-- WEKTOROWY SYMBOLE PALMY I FALI GOLDEN OASIS (SVG) -->
-        <svg class="palm-logo" viewBox="0 0 220 135" fill="none" xmlns="http://w3.org">
+        <!-- WEKTOROWE LOGO PALMY GOLDEN OASIS ZE ZDJĘCIA (SVG) -->
+        <svg class="palm-logo" viewBox="0 0 240 135" fill="none" xmlns="http://w3.org">
             <defs>
-                <linearGradient id="oasisGold" x1="30" y1="10" x2="190" y2="125" gradientUnits="userSpaceOnUse">
+                <linearGradient id="oasisGold" x1="30" y1="10" x2="210" y2="125" gradientUnits="userSpaceOnUse">
                     <stop offset="0%" stop-color="#F7EAB9"/>
                     <stop offset="45%" stop-color="#D4AF37"/>
                     <stop offset="100%" stop-color="#9A7314"/>
                 </linearGradient>
             </defs>
-            <!-- Złoty otwarty łuk wokół palmy -->
-            <path d="M 56 86 A 54 54 0 1 1 164 86" stroke="url(#oasisGold)" stroke-width="5.5" stroke-linecap="round"/>
-            <!-- Pień palmy -->
-            <path d="M 106 94 Q 110 70 107 49 L 113 49 Q 116 70 113 94 Z" fill="url(#oasisGold)"/>
-            <!-- Liście palmy (6 łukowatych liści jak w oryginale) -->
-            <path d="M 109 49 C 94 34, 76 37, 67 48 C 78 44, 93 44, 108 51 Z" fill="url(#oasisGold)"/>
-            <path d="M 109 49 C 91 45, 75 54, 71 68 C 80 59, 93 54, 108 52 Z" fill="url(#oasisGold)"/>
-            <path d="M 109 49 C 98 28, 84 25, 76 31 C 86 31, 98 37, 109 50 Z" fill="url(#oasisGold)"/>
-            <path d="M 111 49 C 126 34, 144 37, 153 48 C 142 44, 127 44, 112 51 Z" fill="url(#oasisGold)"/>
-            <path d="M 111 49 C 129 45, 145 54, 149 68 C 140 59, 127 54, 112 52 Z" fill="url(#oasisGold)"/>
-            <path d="M 111 49 C 122 28, 136 25, 144 31 C 134 31, 122 37, 111 50 Z" fill="url(#oasisGold)"/>
-            <!-- Górna fala -->
-            <path d="M 32 103 C 62 84, 92 88, 118 100 C 140 110, 162 108, 182 95 C 164 114, 138 117, 112 105 C 86 93, 58 91, 32 103 Z" fill="url(#oasisGold)"/>
+            <!-- Złoty otwarty łuk wokół palmy (jak na projekcie) -->
+            <path d="M 65 95 A 54 54 0 1 1 171 78" stroke="url(#oasisGold)" stroke-width="6" stroke-linecap="round"/>
+            <!-- Wygięty pień palmy -->
+            <path d="M 111 98 Q 118 72 117 48 L 123 48 Q 125 74 120 101 Z" fill="url(#oasisGold)"/>
+            <!-- 6 liści palmy (układ dokładnie jak na zdjęciu) -->
+            <path d="M 119 47 C 102 33, 83 37, 73 48 C 85 44, 101 43, 118 49 Z" fill="url(#oasisGold)"/>
+            <path d="M 119 48 C 100 45, 83 55, 78 69 C 88 59, 102 54, 118 50 Z" fill="url(#oasisGold)"/>
+            <path d="M 119 47 C 107 27, 92 25, 84 31 C 94 31, 107 36, 119 48 Z" fill="url(#oasisGold)"/>
+            <path d="M 121 47 C 138 33, 157 37, 167 48 C 155 44, 139 43, 122 49 Z" fill="url(#oasisGold)"/>
+            <path d="M 121 48 C 140 45, 157 55, 162 69 C 152 59, 138 54, 122 50 Z" fill="url(#oasisGold)"/>
+            <path d="M 121 47 C 133 27, 148 25, 156 31 C 146 31, 133 36, 121 48 Z" fill="url(#oasisGold)"/>
+            <!-- Mała wydma/fala po lewej pod palmą -->
+            <path d="M 48 99 C 68 88, 90 91, 110 99 C 90 95, 69 94, 48 99 Z" fill="url(#oasisGold)"/>
+            <!-- Główna górna fala -->
+            <path d="M 28 109 C 62 88, 95 93, 124 106 C 148 116, 172 114, 194 101 C 174 121, 146 124, 118 111 C 90 98, 58 96, 28 109 Z" fill="url(#oasisGold)"/>
             <!-- Dolna fala -->
-            <path d="M 48 113 C 74 98, 100 102, 124 113 C 144 122, 164 119, 178 109 C 162 125, 140 128, 116 117 C 92 106, 68 104, 48 113 Z" fill="url(#oasisGold)"/>
+            <path d="M 52 119 C 80 104, 108 108, 134 119 C 155 128, 176 125, 191 115 C 174 131, 151 134, 126 123 C 101 112, 74 110, 52 119 Z" fill="url(#oasisGold)"/>
         </svg>
 
-        <div class="brand-title">Golden Oasis</div>
-
-        <div class="divider-star">
-            <span class="divider-line"></span>
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="#d4af37">
-                <path d="M12 0L14.8 9.2L24 12L14.8 14.8L12 24L9.2 14.8L0 12L9.2 9.2L12 0Z"/>
-            </svg>
-            <span class="divider-line right"></span>
-        </div>
-
+        <div class="brand-title"><span class="big-cap">G</span>OLDEN <span class="big-cap">O</span>ASIS</div>
+        <div class="single-gold-line"></div>
         <div class="brand-sub">Suite &amp; Spa</div>
         <p class="welcome-text">Prywatna strefa relaksu. Rozgośćcie się i odpocznijcie.</p>
     </header>
